@@ -1,0 +1,81 @@
+html,
+body {
+    overflow-x: hidden;
+}
+
+body {
+
+    padding: 0%;
+    margin: 0%;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.first-role,
+.second-role,
+.third-role,
+.fourth-role,
+.last-role {
+    margin-top: 50px;
+}
+
+.cee,
+.open,
+.close,
+.percent,
+.divide,
+.seven,
+.eight,
+.nine,
+.four,
+.five,
+.six,
+.one,
+.two,
+.three,
+.zero,
+.p-m,
+.dot,
+.equal,
+.multiply,
+.minus,
+.plus {
+    margin-left: 15px;
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border-color: transparent;
+    border-radius: 10px;
+    font-size: 30px;
+}
+
+.delete {
+    margin-left: 17px;
+    color: black;
+    padding: 10px;
+    border-color: transparent;
+    border-radius: 10px;
+    font-size: 10px;
+
+}
+
+.cee,
+.equal {
+    color: black;
+    background-color: gray;
+}
+
+input {
+    width: 299px;
+    padding: 10px;
+}
+
+#display {
+    font-size: 30px;
+
+}
